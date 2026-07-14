@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pinterest Clone</title>
+
+    <!-- favicon -->
+    <link rel="icon" type="image/png" href="https://static.vecteezy.com/system/resources/previews/042/148/616/non_2x/pinterest-logo-pinterest-social-media-icon-free-png.png" >
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body class="bg-white">
+<!-- Navbar -->
+<nav class="sticky top-0 z-50 bg-white shadow-sm px-6 py-3">
+    <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+            <!-- Logo -->
+            <div class="w-10 h-10" rounded-full ><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Pinterest.svg/960px-Pinterest.svg.png" alt="Pinterest logo">
+            </div>
+            <button class="bg-black text-white px-5 py-3 rounded-full font-semibold">
+                Home
+            </button>
+            <button class="font-semibold hover:bg-gray-200 px-5 py-3 rounded-full">
+                Explore
+            </button>
+        </div>
+        <!-- Search Bar -->
+         <div class="flex-1 mx-8 relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-5 top-4 text-gray-500"></i>
+            <input
+                type="text"
+                placeholder="Search"
+                class="w-full bg-gray-100 rounded-full py-3 pl-12 pr-5 outline-none focus:bg-white border focus:border-gray-400">
+        </div>
+    
+        <div class="flex items-center gap-6 text-xl text-gray-700">
+            <i class="fa-solid fa-bell cursor-pointer hover:text-black"></i>
+            <i class="fa-solid fa-message cursor-pointer hover:text-black"></i>
+            <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center font-bold cursor-pointer">
+                N
+            </div>
+        </div>
+    </div>
+</nav>
+<!-- Gallery -->
+<main class="columns-2 sm:columns-3 md:columns-4 lg:columns-5 gap-4 p-4">
+    <!-- Card 1 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/21/e1/43/21e143d293fbbeaa8fdecb197f10ea8d.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/1200x/6d/e7/21/6de7214e003115a95ac0e7ab19ae8a2f.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/1e/8e/77/1e8e77fbfa437a2637d5f7d59531e5e0.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- Card 4 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/a9/d0/cf/a9d0cfebc1adcbe55f47da98b4cc90f4.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- Card 5 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/57/70/ff/5770ff22aedf235a93a243fb27453769.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- Card 6 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/54/a3/78/54a378941b8b445c0150506a49fcde00.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/62/e9/89/62e98969a6b1793b69d3ecb273d746b0.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- Card 8 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src=" https://i.pinimg.com/736x/f1/4b/d0/f14bd0daf5ebf3691848d7e32d3958bd.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- Card 9 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/89/06/89/89068998ad7aea8f693eb2cb89ca87e9.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 10 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/a2/da/0c/a2da0c55d056313a90fc74add4fa3112.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!--card 11  -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/da/e9/a1/dae9a1c4bf68ee207af9186a39144cfb.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 12  -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/f3/58/c7/f358c7e7dfeaa246314ac839f1dc3f07.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!--  card 13 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/b2/17/d9/b217d946c2931cff67890161ccf25069.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 14 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/e1/61/ea/e161ead289c09057e337467940f30c7f.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+
+    <!-- Card 15 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/c6/48/b6/c648b625d4aa6902c41a503018a6a936.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/74/ae/4c/74ae4c2eb38f402e031ee3b6c39e7c55.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 16 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/1200x/7a/63/16/7a63161fca038e7f77a17550d611b9fc.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 17 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/736x/04/41/b1/0441b1ca8d2820f90a7e5ae857381b12.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+    <!-- card 18 -->
+    <div class="mb-4 break-inside-avoid relative group">
+        <img src="https://i.pinimg.com/1200x/7a/63/16/7a63161fca038e7f77a17550d611b9fc.jpg"
+             class="w-full rounded-2xl cursor-pointer transition duration-300 group-hover:brightness-75">
+        <button class="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transition">
+            Save
+        </button>
+    </div>
+
+</main>
+
+
+</body>
+</html>
